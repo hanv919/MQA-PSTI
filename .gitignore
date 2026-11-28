@@ -175,3 +175,14 @@ pytracking/run_local.py
 .hopemeta
 
 .DS_Store
+
+# Experiment artifacts
+/tensorboard/
+/lib/train/output/
+/output/
+/datasets/
+/pretrained_models/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
